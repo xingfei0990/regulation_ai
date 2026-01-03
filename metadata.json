@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AutoRegs AI",
+  "description": "针对汽车法规（ECE, GB）的智能助手，具备AI驱动的图像编辑和合规分析功能。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
